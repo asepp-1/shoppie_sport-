@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shoppie Sport Official Store | Bangga Produk Lokal Berkualitas</title>
+  <meta name="description" content="Shoppie Sport Official Store adalah toko yang menyediakan berbagai produk lokal berkualitas tinggi dengan desain modern, kualitas terbaik, dan harga yang kompetitif.">
+  <meta name="keywords" content="Shoppie Sport Official Store, produk lokal, sepatu olahraga, jersey, celana olahraga, kaos kaki olahraga, toko lokal berkualitas, belanja online Indonesia">
+  <meta name="author" content="Shoppie Sport Official Store">
+
+  <!-- Open Graph Tags untuk SEO & preview share sosial media -->
+  <meta property="og:title" content="Shoppie Sport Official Store | Bangga Produk Lokal Berkualitas">
+  <meta property="og:description" content="Temukan berbagai produk lokal pilihan dengan kualitas terbaik, desain modern, dan harga kompetitif di Shoppie Sport Official Store.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+
+  <!-- Preconnect & Google Fonts: Space Grotesk (display) + Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome CDN untuk ikon -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- ======================================================
+       GOOGLE ANALYTICS DUMMY
+       Ini adalah placeholder untuk Google Analytics.
+       Pada proyek nyata, ganti "G-XXXXXXXXXX" dengan Measurement ID
+       asli dari akun Google Analytics, lalu aktifkan script gtag.js
+       di bawah ini. Untuk keperluan tugas kuliah, script dibiarkan
+       sebagai simulasi/dummy dan tidak mengirim data sungguhan.
+  ======================================================= -->
+  <!--
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+  -->
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ======================================================
+       VIEW 1: LANDING PAGE (Sebelum Login)
+  ======================================================= -->
+  <div class="view" id="landingView">
+
+    <!-- Navbar Landing: Logo Shoppie Sport, tulisan B2C, tombol Login -->
+    <nav class="navbar" id="landingNavbar">
+      <div class="navbar__logo">
+        <i class="fa-solid fa-bolt"></i>
+        <span>Shoppie Sport</span>
+      </div>
+      <div class="navbar__tag">B2C</div>
+      <div class="navbar__links">
+        <a href="#about" class="navbar__link">Tentang Kami</a>
+        <a href="#features" class="navbar__link">Unggulan</a>
+      </div>
+      <button class="btn btn--primary" id="btnOpenLogin">Login</button>
+    </nav>
+
+    <!-- Hero Section dengan ilustrasi sepatu CSS -->
+    <header class="hero" id="hero">
+      <div class="hero__content">
+        <span class="hero__eyebrow">Shoppie Sport Official Store</span>
+        <h1 class="hero__title">Bangga Menggunakan<br>Produk Lokal Berkualitas</h1>
+        <p class="hero__desc">
+          Temukan berbagai produk lokal pilihan dengan kualitas terbaik, desain
+          modern, harga yang kompetitif, serta pengalaman belanja yang aman
+          dan nyaman hanya di Shoppie Sport Official Store.
+        </p>
+        <div class="hero__cta">
+          <button class="btn btn--primary btn--lg" id="btnHeroLogin">
+            Mulai Belanja <i class="fa-solid fa-arrow-right"></i>
+          </button>
+          <a href="#about" class="btn btn--ghost btn--lg">Pelajari Shoppie Sport</a>
+        </div>
+        <div class="hero__stats">
+          <div class="hero__stat">
+            <span class="hero__stat-num">10+</span>
+            <span class="hero__stat-label">Produk Lokal Pilihan</span>
+          </div>
+          <div class="hero__stat">
+            <span class="hero__stat-num">4</span>
+            <span class="hero__stat-label">Kategori Lengkap</span>
+          </div>
+          <div class="hero__stat">
+            <span class="hero__stat-num">100%</span>
+            <span class="hero__stat-label">Produk Original</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__visual" aria-hidden="true">
+        <div class="shoe-glow shoe-glow--1"></div>
+        <div class="shoe-glow shoe-glow--2"></div>
+        <div class="shoe-illustration">
+          <div class="shoe">
+            <div class="shoe__upper"></div>
+            <div class="shoe__stripe"></div>
+            <div class="shoe__laces">
+              <span></span><span></span><span></span><span></span>
+            </div>
+            <div class="shoe__tongue"></div>
+            <div class="shoe__sole"></div>
+            <div class="shoe__sole-bottom"></div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Unggulan: Mengapa Memilih Shoppie Sport Official Store -->
+    <section class="features reveal" id="features">
+      <div class="section-heading">
+        <span class="section-heading__eyebrow">Unggulan</span>
+        <h2>Mengapa Memilih Shoppie Sport Official Store?</h2>
+      </div>
+      <div class="features__grid">
+        <article class="feature-card reveal">
+          <div class="feature-card__icon"><i class="fa-solid fa-medal"></i></div>
+          <h3>Produk Lokal Berkualitas</h3>
+          <p>Produk dipilih melalui proses seleksi sehingga memiliki kualitas terbaik.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-card__icon"><i class="fa-solid fa-tag"></i></div>
+          <h3>Harga Terjangkau</h3>
+          <p>Memberikan harga yang kompetitif tanpa mengurangi kualitas.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-card__icon"><i class="fa-solid fa-truck-fast"></i></div>
+          <h3>Pengiriman Cepat</h3>
+          <p>Pesanan diproses dengan cepat dan dikirim secara aman.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-card__icon"><i class="fa-solid fa-shield-halved"></i></div>
+          <h3>Pembayaran Aman</h3>
+          <p>Mendukung metode pembayaran yang aman dan terpercaya.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-card__icon"><i class="fa-solid fa-headset"></i></div>
+          <h3>Pelayanan Responsif</h3>
+          <p>Tim layanan pelanggan siap membantu dengan cepat dan ramah.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-card__icon"><i class="fa-solid fa-face-smile"></i></div>
+          <h3>Kepuasan Pelanggan</h3>
+          <p>Mengutamakan kepuasan pelanggan melalui produk dan layanan terbaik.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Tentang Kami: Deskripsi Bisnis Shoppie Sport Official Store -->
+    <section class="about reveal" id="about">
+      <div class="about__content">
+        <div class="section-heading">
+          <span class="section-heading__eyebrow">Tentang Kami</span>
+          <h2>Tentang Shoppie Sport Official Store</h2>
+        </div>
+        <p>
+          Shoppie Sport Official Store hadir sebagai penyedia produk lokal berkualitas
+          yang mengutamakan kualitas, kenyamanan, serta kepuasan pelanggan.
+          Kami menghadirkan berbagai pilihan produk terbaik hasil karya lokal
+          dengan standar kualitas tinggi, desain modern, dan harga yang
+          terjangkau.
+        </p>
+        <p>
+          Melalui pelayanan yang ramah, proses transaksi yang aman, serta
+          komitmen terhadap kualitas, kami ingin menjadi pilihan utama
+          masyarakat dalam mendukung dan menggunakan produk lokal terbaik
+          Indonesia.
+        </p>
+
+        <div class="about__badges">
+          <div class="about__badge">
+            <i class="fa-solid fa-award"></i>
+            <span>Kualitas Terjamin</span>
+          </div>
+          <div class="about__badge">
+            <i class="fa-solid fa-heart"></i>
+            <span>Bangga Produk Lokal</span>
+          </div>
+          <div class="about__badge">
+            <i class="fa-solid fa-lock"></i>
+            <span>Belanja Aman &amp; Nyaman</span>
+          </div>
+        </div>
+
+        <button class="btn btn--primary" id="btnAboutLogin">Masuk &amp; Mulai Belanja</button>
+      </div>
+    </section>
+
+    <!-- Footer Landing -->
+    <footer class="footer">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <div class="navbar__logo">
+            <i class="fa-solid fa-bolt"></i>
+            <span>Shoppie Sport</span>
+          </div>
+          <p>Toko resmi produk lokal berkualitas tinggi, desain modern, harga kompetitif.</p>
+        </div>
+        <div class="footer__social">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+          <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <p class="footer__copy">&copy; 2026 Shoppie Sport Official Store. Seluruh hak cipta dilindungi.</p>
+    </footer>
+  </div>
+
+  <!-- ======================================================
+       VIEW 2: BUYER (Pembeli)
+  ======================================================= -->
+  <div class="view hidden" id="buyerView">
+
+    <nav class="navbar" id="buyerNavbar">
+      <div class="navbar__logo">
+        <i class="fa-solid fa-bolt"></i>
+        <span>Shoppie Sport</span>
+      </div>
+      <div class="navbar__links">
+        <a href="#katalogSection" class="navbar__link">Katalog Produk</a>
+        <a href="#contactSection" class="navbar__link">Kontak</a>
+      </div>
+      <div class="navbar__actions">
+        <button class="icon-btn" id="btnOpenCart" aria-label="Buka keranjang">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+        <span class="navbar__role">Pembeli</span>
+        <button class="btn btn--ghost" id="btnBuyerLogout">Logout</button>
+      </div>
+    </nav>
+
+    <section class="catalog-toolbar" id="katalogSection">
+      <div class="search-box">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" id="searchInput" placeholder="Cari nama produk...">
+      </div>
+      <div class="filter-group">
+        <select id="filterCategory" aria-label="Filter kategori">
+          <option value="all">Semua Kategori</option>
+          <option value="Sepatu">Sepatu</option>
+          <option value="Jersey">Jersey</option>
+          <option value="Celana">Celana</option>
+          <option value="Kaos Kaki">Kaos Kaki</option>
+        </select>
+        <select id="filterPrice" aria-label="Filter harga">
+          <option value="all">Semua Harga</option>
+          <option value="low">Di bawah Rp300.000</option>
+          <option value="mid">Rp300.000 - Rp600.000</option>
+          <option value="high">Di atas Rp600.000</option>
+        </select>
+      </div>
+    </section>
+
+    <main class="catalog">
+      <div class="product-grid" id="productGrid">
+        <!-- Produk dirender secara dinamis oleh JavaScript -->
+      </div>
+      <p class="empty-state hidden" id="emptyState">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        Produk tidak ditemukan. Coba kata kunci atau filter lain.
+      </p>
+    </main>
+
+    <!-- Hubungi Kami -->
+    <section class="contact-section reveal" id="contactSection">
+      <div class="section-heading">
+        <span class="section-heading__eyebrow">Kontak</span>
+        <h2>Hubungi Kami</h2>
+        <p>
+          Kami siap membantu Anda apabila memiliki pertanyaan mengenai produk,
+          proses pemesanan, maupun informasi lainnya. Jangan ragu untuk
+          menghubungi tim Shoppie Sport Official Store agar kami dapat memberikan
+          pelayanan terbaik.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-item">
+          <i class="fa-solid fa-envelope"></i>
+          <div>
+            <strong>Email</strong>
+            <span>shoppiesport@shoppiesportofficial.co.id</span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <i class="fa-brands fa-whatsapp"></i>
+          <div>
+            <strong>WhatsApp</strong>
+            <span>+62 896-3628-3536</span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <i class="fa-solid fa-phone"></i>
+          <div>
+            <strong>Telepon</strong>
+            <span>(021) 123-4567</span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <i class="fa-solid fa-location-dot"></i>
+          <div>
+            <strong>Alamat</strong>
+            <span>Jl. Raya Cimahi No. 8, Cimahi, Indonesia</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-social">
+        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+        <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+      </div>
+
+      <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--lg">
+        Hubungi Kami Sekarang <i class="fa-brands fa-whatsapp"></i>
+      </a>
+    </section>
+
+    <footer class="footer">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <div class="navbar__logo">
+            <i class="fa-solid fa-bolt"></i>
+            <span>Shoppie Sport</span>
+          </div>
+          <p>Toko resmi produk lokal berkualitas tinggi, desain modern, harga kompetitif.</p>
+        </div>
+        <div class="footer__social">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+          <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <p class="footer__copy">&copy; 2026 Shoppie Sport Official Store. Seluruh hak cipta dilindungi.</p>
+    </footer>
+  </div>
+
+  <!-- ======================================================
+       VIEW 3: ADMIN
+  ======================================================= -->
+  <div class="view hidden" id="adminView">
+
+    <nav class="navbar" id="adminNavbar">
+      <div class="navbar__logo">
+        <i class="fa-solid fa-bolt"></i>
+        <span>Shoppie Sport</span>
+      </div>
+      <div class="navbar__actions">
+        <span class="navbar__role">Admin</span>
+        <button class="btn btn--ghost" id="btnAdminLogout">Logout</button>
+      </div>
+    </nav>
+
+    <main class="admin-dashboard">
+      <div class="section-heading section-heading--left">
+        <span class="section-heading__eyebrow">Dashboard</span>
+        <h1>Kelola Produk</h1>
+        <p>Perbarui harga, stok, ukuran, dan deskripsi produk Shoppie Sport Official Store. Perubahan tersimpan otomatis dan langsung terlihat oleh Pembeli.</p>
+      </div>
+
+      <!-- Ringkasan Statistik Dashboard Admin -->
+      <div class="admin-summary" id="adminSummary">
+        <div class="summary-card">
+          <div class="summary-card__icon"><i class="fa-solid fa-boxes-stacked"></i></div>
+          <div class="summary-card__info">
+            <span class="summary-card__label">Total Produk</span>
+            <span class="summary-card__value" id="summaryTotalProduk">0 Produk</span>
+          </div>
+        </div>
+        <div class="summary-card">
+          <div class="summary-card__icon"><i class="fa-solid fa-warehouse"></i></div>
+          <div class="summary-card__info">
+            <span class="summary-card__label">Total Stok</span>
+            <span class="summary-card__value" id="summaryTotalStok">0 Item</span>
+          </div>
+        </div>
+        <div class="summary-card summary-card--warning">
+          <div class="summary-card__icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+          <div class="summary-card__info">
+            <span class="summary-card__label">Stok Menipis</span>
+            <span class="summary-card__value" id="summaryLowStock">0 Produk</span>
+          </div>
+        </div>
+        <div class="summary-card summary-card--danger">
+          <div class="summary-card__icon"><i class="fa-solid fa-circle-xmark"></i></div>
+          <div class="summary-card__info">
+            <span class="summary-card__label">Stok Habis</span>
+            <span class="summary-card__value" id="summaryOutOfStock">0 Produk</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="table-wrapper">
+        <table class="admin-table">
+          <thead>
+            <tr>
+              <th>Produk</th>
+              <th>Kategori</th>
+              <th>Harga</th>
+              <th>Stok</th>
+              <th>Ukuran</th>
+              <th>Aksi</th>
+            </tr>
+          </thead>
+          <tbody id="adminTableBody">
+            <!-- Baris produk dirender secara dinamis oleh JavaScript -->
+          </tbody>
+        </table>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <div class="navbar__logo">
+            <i class="fa-solid fa-bolt"></i>
+            <span>Shoppie Sport</span>
+          </div>
+          <p>Toko resmi produk lokal berkualitas tinggi, desain modern, harga kompetitif.</p>
+        </div>
+      </div>
+      <p class="footer__copy">&copy; 2026 Shoppie Sport Official Store. Seluruh hak cipta dilindungi.</p>
+    </footer>
+  </div>
+
+  <!-- ======================================================
+       MODAL: LOGIN
+  ======================================================= -->
+  <div class="modal-overlay hidden" id="loginModal">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="loginModalTitle">
+      <button class="modal__close" id="closeLoginModal" aria-label="Tutup">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="login-step" id="loginChoiceStep">
+        <h2 id="loginModalTitle">Masuk ke Shoppie Sport</h2>
+        <p class="modal__subtitle">Pilih jenis akun untuk melanjutkan.</p>
+        <div class="login-choice">
+          <button class="role-card" id="btnChooseBuyer">
+            <i class="fa-solid fa-user"></i>
+            <span>Login sebagai Pembeli</span>
+          </button>
+          <button class="role-card" id="btnChooseAdmin">
+            <i class="fa-solid fa-user-shield"></i>
+            <span>Login sebagai Admin</span>
+          </button>
+        </div>
+      </div>
+
+      <form class="login-step hidden" id="adminLoginStep" novalidate>
+        <h2>Login Admin</h2>
+        <p class="modal__subtitle">Masukkan password untuk mengakses dashboard admin.</p>
+        <label class="field-label" for="adminPasswordInput">Password Admin</label>
+        <input class="field-input" type="password" id="adminPasswordInput" placeholder="Masukkan password">
+        <p class="hint-text">Password Admin Tugas: <strong>admin123</strong></p>
+        <p class="error-text hidden" id="adminLoginError">Password salah. Silakan coba lagi.</p>
+        <div class="modal__actions">
+          <button type="button" class="btn btn--ghost" id="btnBackToChoice">Kembali</button>
+          <button type="submit" class="btn btn--primary">Masuk</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ======================================================
+       MODAL: DETAIL PRODUK
+  ======================================================= -->
+  <div class="modal-overlay hidden" id="productDetailModal">
+    <div class="modal modal--lg" role="dialog" aria-modal="true">
+      <button class="modal__close" id="closeProductDetailModal" aria-label="Tutup">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="product-detail" id="productDetailContent">
+        <!-- Konten detail produk dirender secara dinamis oleh JavaScript -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================
+       MODAL: KERANJANG (CART)
+  ======================================================= -->
+  <div class="modal-overlay hidden" id="cartModal">
+    <div class="modal modal--lg" role="dialog" aria-modal="true">
+      <button class="modal__close" id="closeCartModal" aria-label="Tutup">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <h2>Keranjang Belanja</h2>
+
+      <div class="cart-list" id="cartList">
+        <!-- Item cart dirender secara dinamis oleh JavaScript -->
+      </div>
+
+      <div class="cart-summary" id="cartSummary">
+        <div class="cart-summary__row">
+          <span>Subtotal</span>
+          <span id="cartSubtotal">Rp0</span>
+        </div>
+        <div class="cart-summary__row cart-summary__row--total">
+          <span>Total</span>
+          <span id="cartTotal">Rp0</span>
+        </div>
+        <button class="btn btn--primary btn--block" id="btnGoCheckout">
+          Lanjut ke Checkout <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================
+       MODAL: CHECKOUT
+  ======================================================= -->
+  <div class="modal-overlay hidden" id="checkoutModal">
+    <div class="modal modal--lg" role="dialog" aria-modal="true">
+      <button class="modal__close" id="closeCheckoutModal" aria-label="Tutup">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <h2>Checkout</h2>
+      <p class="modal__subtitle">Lengkapi data pengiriman dan pilih metode pembayaran.</p>
+
+      <div class="cart-list" id="checkoutItemsList">
+        <!-- Ringkasan produk (termasuk gambar) dirender secara dinamis oleh JavaScript,
+             menggunakan sumber gambar yang sama persis dengan Halaman Detail Produk -->
+      </div>
+
+      <form id="checkoutForm" novalidate>
+        <div class="form-grid">
+          <div class="field">
+            <label class="field-label" for="checkoutName">Nama Lengkap</label>
+            <input class="field-input" type="text" id="checkoutName" name="name" placeholder="Nama penerima">
+            <span class="field-error" id="errName"></span>
+          </div>
+          <div class="field">
+            <label class="field-label" for="checkoutEmail">Email</label>
+            <input class="field-input" type="email" id="checkoutEmail" name="email" placeholder="nama@email.com">
+            <span class="field-error" id="errEmail"></span>
+          </div>
+          <div class="field">
+            <label class="field-label" for="checkoutPhone">Nomor HP</label>
+            <input class="field-input" type="tel" id="checkoutPhone" name="phone" placeholder="08xxxxxxxxxx">
+            <span class="field-error" id="errPhone"></span>
+          </div>
+          <div class="field">
+            <label class="field-label" for="checkoutPostal">Kode Pos</label>
+            <input class="field-input" type="text" id="checkoutPostal" name="postal" placeholder="Kode pos">
+            <span class="field-error" id="errPostal"></span>
+          </div>
+          <div class="field field--full">
+            <label class="field-label" for="checkoutAddress">Alamat Lengkap</label>
+            <textarea class="field-input" id="checkoutAddress" name="address" rows="3" placeholder="Nama jalan, nomor rumah, RT/RW, kecamatan"></textarea>
+            <span class="field-error" id="errAddress"></span>
+          </div>
+          <div class="field">
+            <label class="field-label" for="checkoutProvince">Provinsi</label>
+            <input class="field-input" type="text" id="checkoutProvince" name="province" placeholder="Provinsi">
+            <span class="field-error" id="errProvince"></span>
+          </div>
+          <div class="field">
+            <label class="field-label" for="checkoutCity">Kota</label>
+            <input class="field-input" type="text" id="checkoutCity" name="city" placeholder="Kota/Kabupaten">
+            <span class="field-error" id="errCity"></span>
+          </div>
+        </div>
+
+        <div class="field field--full">
+          <label class="field-label">Metode Pembayaran</label>
+          <div class="payment-options">
+            <label class="payment-option">
+              <input type="radio" name="payment" value="Midtrans">
+              <span><i class="fa-solid fa-credit-card"></i> Midtrans (Dummy)</span>
+            </label>
+            <label class="payment-option">
+              <input type="radio" name="payment" value="Xendit">
+              <span><i class="fa-solid fa-wallet"></i> Xendit (Dummy)</span>
+            </label>
+            <label class="payment-option">
+              <input type="radio" name="payment" value="PayPal">
+              <span><i class="fa-brands fa-paypal"></i> PayPal (Dummy)</span>
+            </label>
+          </div>
+          <span class="field-error" id="errPayment"></span>
+        </div>
+
+        <div class="checkout-total" id="checkoutTotalDisplay">
+          Total Pembayaran: <strong id="checkoutTotalAmount">Rp0</strong>
+        </div>
+
+        <button type="submit" class="btn btn--primary btn--block btn--lg">
+          Bayar Sekarang <i class="fa-solid fa-lock"></i>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ======================================================
+       MODAL: SUKSES CHECKOUT
+  ======================================================= -->
+  <div class="modal-overlay hidden" id="successModal">
+    <div class="modal modal--sm modal--center" role="dialog" aria-modal="true">
+      <i class="fa-solid fa-circle-check success-icon"></i>
+      <h2>Pesanan Berhasil!</h2>
+      <p>Terima kasih telah berbelanja di Shoppie Sport. Pesananmu sedang diproses dan akan segera dikirim.</p>
+      <button class="btn btn--primary btn--block" id="btnSuccessClose">Kembali Belanja</button>
+    </div>
+  </div>
+
+  <!-- ======================================================
+       MODAL: EDIT PRODUK (ADMIN)
+  ======================================================= -->
+  <div class="modal-overlay hidden" id="adminEditModal">
+    <div class="modal" role="dialog" aria-modal="true">
+      <button class="modal__close" id="closeAdminEditModal" aria-label="Tutup">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <h2>Edit Produk</h2>
+      <p class="modal__subtitle" id="adminEditProductName"></p>
+
+      <form id="adminEditForm" novalidate>
+        <input type="hidden" id="adminEditProductId">
+
+        <div class="field">
+          <label class="field-label" for="adminEditPrice">Harga (Rp)</label>
+          <input class="field-input" type="number" id="adminEditPrice" min="0" step="1000">
+        </div>
+
+        <div class="field">
+          <label class="field-label" for="adminEditStock">Stok</label>
+          <input class="field-input" type="number" id="adminEditStock" min="0" step="1">
+        </div>
+
+        <div class="field">
+          <label class="field-label">Ukuran Tersedia</label>
+          <div class="size-checkbox-group" id="adminEditSizes">
+            <!-- Checkbox ukuran dirender secara dinamis sesuai kategori produk -->
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="field-label" for="adminEditDesc">Deskripsi</label>
+          <textarea class="field-input" id="adminEditDesc" rows="4"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn--primary btn--block">Simpan Perubahan</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Container Toast/Alert Elegan -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <!-- Tombol Back To Top -->
+  <button class="back-to-top" id="backToTopBtn" aria-label="Kembali ke atas">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Loading Overlay Awal -->
+  <div class="page-loader" id="pageLoader">
+    <div class="page-loader__spinner"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
