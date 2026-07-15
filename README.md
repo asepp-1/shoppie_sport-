@@ -1,4 +1,4 @@
-*link github:*https://github.com/asepp-1/shoppie_sport- *link repository:* https://asepp-1.github.io/shoppie_sport-/
+link github: https://github.com/asepp-1/shoppie_sport-  link repository: https://asepp-1.github.io/shoppie_sport-/
 
 **Shoppie Sport Official Store** adalah website e-commerce untuk toko perlengkapan olahraga lokal, menyediakan kategori produk sepatu, jersey, celana, dan kaos kaki. Website ini dibangun sebagai aplikasi *single page* menggunakan HTML, CSS, dan JavaScript murni (tanpa framework, tanpa proses build), dengan seluruh data produk, keranjang belanja, dan sesi login disimpan di `localStorage` browser.
 
